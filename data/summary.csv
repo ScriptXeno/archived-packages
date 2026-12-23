@@ -1,0 +1,9 @@
+registry,rank_from,rank_to,packages_with_github_repo,archived,archived_and_not_moved,not_moved_and_not_flagged,repository_not_found
+npm,1,1000,996,16,15,12,0
+npm,1001,5000,3925,100,73,45,15
+npm,5001,15000,9740,354,308,216,78
+npm,1,15000,14661,470,396,273,93
+pypi,1,1000,902,14,11,8,1
+pypi,1001,5000,3457,90,79,69,23
+pypi,5001,15000,8110,336,307,281,124
+pypi,1,15000,12469,440,397,358,148
